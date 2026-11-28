@@ -1,7 +1,8 @@
 theme: jekyll-theme-cayman
 title: "Marco Ferretti"
 description: "Full Stack Software Developer"
-url: "https://cv.marcodellemarche.com"
+url: "https://marcodellemarche.com"
+baseurl: "/cv"
 author: "Marco Ferretti"
 plugins:
   - jekyll-seo-tag
